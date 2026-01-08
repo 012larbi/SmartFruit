@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00D084;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00BFA5;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#1E1E1E"/>
+  <circle cx="256" cy="256" r="220" fill="url(#grad1)" filter="url(#glow)"/>
+
+  <!-- Apple shape -->
+  <path d="M256 380c-80 0-120-60-120-120 0-80 60-140 120-140s120 60 120 140c0 60-40 120-120 120z" fill="#1E1E1E"/>
+
+  <!-- Leaf -->
+  <path d="M256 100c0 0 30-40 60-40c-10 30-40 60-60 60z" fill="#00D084"/>
+
+  <!-- Stem -->
+  <rect x="250" y="100" width="12" height="30" rx="6" fill="#4A4A4A"/>
+
+  <!-- AI symbol -->
+  <text x="256" y="290" font-family="Arial Black" font-size="80" fill="url(#grad1)" text-anchor="middle" font-weight="bold">AI</text>
+</svg>
+
